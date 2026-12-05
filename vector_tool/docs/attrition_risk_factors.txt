@@ -1,0 +1,35 @@
+Key Attrition Risk Factors and Assessment Guide
+
+Primary factors contributing to employee attrition.
+
+Top Predictors:
+- Overtime: significantly higher risk
+- MonthlyIncome: lower income increases risk
+- Age: younger employees under 30 higher rates
+- MaritalStatus: single employees higher attrition
+- DistanceFromHome: long commutes increase risk
+- JobSatisfaction: low 1-2 is strong predictor
+- WorkLifeBalance: rating of 1 critical factor
+- YearsAtCompany: 1-3 years tenure high risk
+- YearsSinceLastPromotion: long gaps increase risk
+- NumCompaniesWorked: job-hopping indicates higher risk
+- Department: Sales and HR higher than R&D
+- JobRole: Sales Rep and Lab Technician highest risk
+- BusinessTravel: frequent travel correlates with attrition
+
+Department Insights:
+Sales: highest attrition, Sales Reps most at risk, overtime and travel key factors
+R&D: lower attrition, Lab Technicians elevated risk, career growth important
+HR: varies widely, HR Managers stay longer
+
+Tenure Patterns:
+- First year is critical
+- Years 2-3 often leave for external opportunities
+- Beyond 5 years tend to be stable
+
+Assessment Process:
+1. Collect key features
+2. Run ML prediction
+3. Retrieve relevant policies
+4. Query knowledge graph
+5. Generate retention plan

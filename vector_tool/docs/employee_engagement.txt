@@ -1,0 +1,36 @@
+Employee Engagement and Satisfaction Programs
+
+Engaged employees are less likely to leave.
+
+Engagement Drivers:
+- Meaningful work and clear purpose
+- Recognition and appreciation
+- Positive relationships with managers
+- Opportunities for growth
+- Fair treatment and trust
+
+Satisfaction Assessment:
+- JobSatisfaction 1-4: Low to Very High
+- EnvironmentSatisfaction 1-4: Low to Very High
+- RelationshipSatisfaction 1-4: Low to Very High
+- JobInvolvement 1-4: Low to Very High
+
+Engagement Risk Indicators:
+- JobSatisfaction of 1 is strong attrition predictor
+- EnvironmentSatisfaction of 1 indicates toxic concerns
+- RelationshipSatisfaction of 1 suggests conflict
+- JobInvolvement of 1 indicates disengagement
+
+Engagement Actions:
+- Quarterly pulse surveys
+- Annual comprehensive survey
+- Manager action plans
+- Skip-level meetings
+- Employee resource groups
+
+Recognition Programs:
+- Employee of the Month
+- Peer-to-peer recognition
+- Spot bonuses
+- Anniversary milestones
+- Annual awards

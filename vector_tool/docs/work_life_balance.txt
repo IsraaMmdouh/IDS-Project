@@ -1,0 +1,29 @@
+Work-Life Balance and Well-being Programs
+
+Work-life balance directly impacts satisfaction and retention.
+
+Programs and Policies:
+- Flexible work arrangements (hybrid, remote)
+- Generous parental leave (16 weeks paid)
+- Mental health days (5 per year)
+- On-site wellness programs
+- Employee Assistance Program
+
+Risk Indicators:
+- WorkLifeBalance rating of 1 is a strong attrition predictor
+- DistanceFromHome above 20 miles shows lower balance
+- Frequent business travel correlates with lower satisfaction
+- Employees with families and high travel at elevated risk
+
+Manager Guidelines:
+- Respect off-hours communication
+- Plan travel with employee preferences
+- Support flexible scheduling
+- Monitor workload distribution
+- Recognize burnout signs
+
+Business Travel Policy:
+- Non-Travel: office-based
+- Travel_Rarely: less than 20 percent
+- Travel_Frequently: over 40 percent requires approval
+- Frequent travelers need quarterly check-ins

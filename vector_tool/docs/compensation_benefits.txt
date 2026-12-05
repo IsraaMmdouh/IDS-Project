@@ -1,0 +1,27 @@
+Compensation and Benefits Framework
+
+Competitive compensation is foundational to retention.
+
+Compensation Structure:
+- Base salary reviewed annually
+- Performance bonus 10-20 percent for ICs, 20-30 for managers
+- Stock option program levels 0-3
+- Annual cost-of-living adjustments
+
+Benefits Package:
+- Health insurance (medical, dental, vision)
+- Retirement plan with 6 percent match
+- Life and disability insurance
+- Wellness stipend 1200 per year
+- Professional development budget 2000 per year
+
+Compensation Risk Factors:
+- MonthlyIncome below market rate increases attrition
+- StockOptionLevel of 0 correlates with higher attrition
+- PercentSalaryHike below 12 percent may feel undervalued
+- Long-tenured employees with stagnant salaries at risk
+
+Level-Based Compensation:
+- Entry level 1: 2000 to 5000 monthly
+- Mid level 2-3: 5000 to 12000 monthly
+- Senior level 4-5: 12000 to 25000 monthly
